@@ -16,7 +16,7 @@ Empezó como versión para Mac de Lunar IPS 1.02 (FuSoYa).
 | Windows, línea de órdenes | [`Windows/patchfx-cli.exe`](Windows/patchfx-cli.exe) |
 | Linux, con GTK integrado (64 bits) | [`Linux/PatchFX-1.3-x86_64-con-GTK.AppImage`](Linux/PatchFX-1.3-x86_64-con-GTK.AppImage) |
 | Linux, sin GTK (usa el del sistema) | [`Linux/PatchFX-1.3-x86_64-sin-GTK.tar.gz`](Linux/PatchFX-1.3-x86_64-sin-GTK.tar.gz) |
-| Linux, Terminal (cualquier Linux de 64 bits) | [`Linux/patchfx-cli-linux-x86_64`](Linux/patchfx-cli-linux-x86_64) |
+| Linux, Terminal (cualquier Linux de 64 bits) | [`Linux/patchfx-cli-1.3-linux-x86_64.tar.gz`](Linux/patchfx-cli-1.3-linux-x86_64.tar.gz) |
 
 ### macOS
 La app solo lleva firma local. La primera vez, ábrela con clic derecho › **Abrir**; o quita la cuarentena:
@@ -39,7 +39,7 @@ Hay dos versiones con ventana:
   ./patchfx            # o: sh instalar.sh  (lo instala en ~/.local con su entrada en el menú)
   ```
 
-Las dos se compilaron en Ubuntu 24.04: necesitan un Linux de esa época o posterior (la sin GTK, glibc 2.34 o posterior: Ubuntu 22.04, Debian 12, Fedora 35, Mint 21…). La de Terminal funciona en cualquier Linux de 64 bits.
+Las dos se compilaron en Ubuntu 24.04: necesitan un Linux de esa época o posterior (la sin GTK, glibc 2.34 o posterior: Ubuntu 22.04, Debian 12, Fedora 35, Mint 21…). La de Terminal (`tar xzf patchfx-cli-1.3-linux-x86_64.tar.gz`, y luego `./patchfx-cli`) funciona en cualquier Linux de 64 bits.
 
 ### Uso en Terminal (macOS, Windows y Linux)
 ```
