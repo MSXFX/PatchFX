@@ -14,6 +14,9 @@ Empezó como versión para Mac de Lunar IPS 1.02 (FuSoYa).
 | macOS, Terminal | [`macOS/patchfx-Terminal-macOS.zip`](macOS/patchfx-Terminal-macOS.zip) |
 | Windows, con ventana | [`Windows/PatchFX.exe`](Windows/PatchFX.exe) |
 | Windows, línea de órdenes | [`Windows/patchfx-cli.exe`](Windows/patchfx-cli.exe) |
+| Linux, con GTK integrado (64 bits) | [`Linux/PatchFX-1.3-x86_64-con-GTK.AppImage`](Linux/PatchFX-1.3-x86_64-con-GTK.AppImage) |
+| Linux, sin GTK (usa el del sistema) | [`Linux/PatchFX-1.3-x86_64-sin-GTK.tar.gz`](Linux/PatchFX-1.3-x86_64-sin-GTK.tar.gz) |
+| Linux, Terminal (cualquier Linux de 64 bits) | [`Linux/patchfx-cli-linux-x86_64`](Linux/patchfx-cli-linux-x86_64) |
 
 ### macOS
 La app solo lleva firma local. La primera vez, ábrela con clic derecho › **Abrir**; o quita la cuarentena:
@@ -21,7 +24,24 @@ La app solo lleva firma local. La primera vez, ábrela con clic derecho › **Ab
 xattr -dr com.apple.quarantine PatchFX.app
 ```
 
-### Uso en Terminal (macOS y Windows)
+### Linux
+Hay dos versiones con ventana:
+- **Con GTK integrado** (`.AppImage`, unos 32 MB): un solo fichero, no necesita nada más.
+  ```
+  chmod +x PatchFX-1.3-x86_64-con-GTK.AppImage
+  ./PatchFX-1.3-x86_64-con-GTK.AppImage
+  ```
+  Si se queja de FUSE, instala `libfuse2` (en Ubuntu 24.04, `libfuse2t64`) o ábrelo con `--appimage-extract-and-run`.
+- **Sin GTK** (`.tar.gz`, unos 400 KB): usa el GTK 3 del sistema, que traen casi todos los escritorios.
+  ```
+  tar xzf PatchFX-1.3-x86_64-sin-GTK.tar.gz
+  cd PatchFX-1.3-x86_64-sin-GTK
+  ./patchfx            # o: sh instalar.sh  (lo instala en ~/.local con su entrada en el menú)
+  ```
+
+Las dos se compilaron en Ubuntu 24.04: necesitan un Linux de esa época o posterior (la sin GTK, glibc 2.34 o posterior: Ubuntu 22.04, Debian 12, Fedora 35, Mint 21…). La de Terminal funciona en cualquier Linux de 64 bits.
+
+### Uso en Terminal (macOS, Windows y Linux)
 ```
 patchfx info   PARCHE
 patchfx check  PARCHE FICHERO...
